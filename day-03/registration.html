@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eventora | Event Registration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111c33;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #334155;
+        }
+
+        header h1 {
+            color: #ffd479;
+        }
+
+        main {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .form-container {
+            background: #172338;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #334155;
+        }
+
+        h2 {
+            color: #ffd479;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #aab8cc;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            color: #f1f5f9;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #475569;
+            border-radius: 7px;
+            background: #0b1120;
+            color: white;
+            font-size: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: 2px solid #ffd479;
+            border-color: #ffd479;
+        }
+
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 8px;
+        }
+
+        .checkbox-label {
+            display: inline;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #ffd479;
+            color: #10152f;
+            border: none;
+            border-radius: 7px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: white;
+        }
+
+        .table-section {
+            margin-top: 35px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #475569;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            color: #ffd479;
+            background: #172338;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 15px auto;
+            }
+
+            .form-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>✦ EVENTORA</h1>
+        <p>Smart Event Management System</p>
+    </header>
+
+    <main>
+
+        <section class="form-container">
+
+            <h2>Event Registration Form</h2>
+
+            <p class="description">
+                Register now and be a part of our exciting events!
+            </p>
+
+            <form action="#" method="get">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                        minlength="3"
+                        maxlength="50">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="10 digit mobile number"
+                        pattern="[0-9]{10}"
+                        title="Enter a 10 digit phone number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="event">Select Event *</label>
+                    <select id="event" name="event" required>
+                        <option value="">Choose an event</option>
+                        <option value="music">Music Festival</option>
+                        <option value="tech">Tech Conference</option>
+                        <option value="art">Art & Creativity</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Event Date *</label>
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="attendees">Number of Attendees *</label>
+                    <input
+                        type="number"
+                        id="attendees"
+                        name="attendees"
+                        min="1"
+                        max="5"
+                        value="1"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="4"
+                        maxlength="300"
+                        placeholder="Write your message here">
+                    </textarea>
+                </div>
+
+                <div class="form-group">
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required>
+                    <label for="terms" class="checkbox-label">
+                        I agree to the registration terms.
+                    </label>
+                </div>
+
+                <button type="submit">Submit Registration</button>
+
+                <button type="reset">Reset Form</button>
+
+            </form>
+
+        </section>
+
+        <section class="table-section">
+
+            <h2>Event Information</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event Name</th>
+                        <th>Category</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Music Festival</td>
+                        <td>Entertainment</td>
+                        <td>Event Venue</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tech Conference</td>
+                        <td>Technology</td>
+                        <td>Event Venue</td>
+                    </tr>
+
+                    <tr>
+                        <td>Art & Creativity</td>
+                        <td>Art</td>
+                        <td>Event Venue</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Designed & Developed by Vaidehi Bhanap</p>
+        <p>© 2026 Eventora</p>
+    </footer>
+
+</body>
+</html>
